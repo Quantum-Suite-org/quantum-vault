@@ -30,7 +30,7 @@ Your notes, snippets and commands are stored on your machine. Quantum Vault has 
 
 ## Installation
 
-### WinGet (recommended, once published)
+### WinGet
 ```powershell
 winget install Quantum-suite-org.QuantumVault
 ```
